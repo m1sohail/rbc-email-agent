@@ -1,0 +1,10 @@
+[
+  { "application_id": "123456", "status": "approved" },
+  { "application_id": "234567", "status": "underwriting" },
+  { "application_id": "345678", "status": "pending_docs" },
+  { "application_id": "456789", "status": "pre_qualification" },
+  { "application_id": "543216", "status": "closing" },
+  { "application_id": "567890", "status": "underwriting" },
+  { "application_id": "678901", "status": "pending_docs" },
+  { "application_id": "789012", "status": "pre_qualification" }
+]
